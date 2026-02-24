@@ -1,0 +1,2443 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "s8wQE",
+      "x": 0,
+      "y": 0,
+      "name": "MOKU Landing Page",
+      "clip": true,
+      "width": 1440,
+      "fill": "#FAF8F5",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "no35J",
+          "name": "Navigation",
+          "width": "fill_container",
+          "height": 80,
+          "fill": "#FAF8F5",
+          "padding": [
+            0,
+            60
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "wKKAG",
+              "name": "Nav Links",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "5STrb",
+                  "name": "link1",
+                  "fill": "#2C2825",
+                  "content": "系列",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "Y9jCR",
+                  "name": "link2",
+                  "fill": "#2C2825",
+                  "content": "故事",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "letterSpacing": 1
+                },
+                {
+                  "type": "text",
+                  "id": "QEutj",
+                  "name": "link3",
+                  "fill": "#2C2825",
+                  "content": "可持续",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "letterSpacing": 1
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "y2J2v",
+              "name": "Logo",
+              "layout": "vertical",
+              "gap": 2,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "PAq0x",
+                  "name": "logoText",
+                  "fill": "#2C2825",
+                  "content": "MOKU",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 24,
+                  "fontWeight": "300",
+                  "letterSpacing": 7
+                },
+                {
+                  "type": "text",
+                  "id": "eNmKn",
+                  "name": "logoCn",
+                  "fill": "#8C8278",
+                  "content": "木刻",
+                  "fontFamily": "Noto Serif SC",
+                  "fontSize": 10,
+                  "letterSpacing": 3
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nXS9E",
+              "name": "Nav Icons",
+              "gap": 4,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "wAEbY",
+                  "name": "searchIcon",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "search",
+                  "iconFontFamily": "lucide",
+                  "fill": "#8C8278"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "KQswb",
+                  "name": "userIcon",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "user",
+                  "iconFontFamily": "lucide",
+                  "fill": "#8C8278"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "iIan0",
+                  "name": "bagIcon",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "shopping-bag",
+                  "iconFontFamily": "lucide",
+                  "fill": "#8C8278"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "4Gcxq",
+          "name": "Hero Section",
+          "clip": true,
+          "width": "fill_container",
+          "height": 900,
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "irVNr",
+              "x": 0,
+              "y": 0,
+              "name": "Hero BG",
+              "metadata": {
+                "type": "unsplash",
+                "username": "adryan_studio",
+                "link": "https://unsplash.com/@adryan_studio",
+                "author": "Puscas Adryan"
+              },
+              "width": 1440,
+              "height": 900,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1766733041960-0de62f403e7b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5NDA5MzN8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              }
+            },
+            {
+              "type": "rectangle",
+              "id": "gIqDh",
+              "x": 0,
+              "y": 0,
+              "name": "Hero Overlay",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 0,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#FAF8F500",
+                    "position": 0
+                  },
+                  {
+                    "color": "#FAF8F580",
+                    "position": 0.5
+                  },
+                  {
+                    "color": "#FAF8F5F0",
+                    "position": 0.85
+                  },
+                  {
+                    "color": "#FAF8F5",
+                    "position": 1
+                  }
+                ]
+              },
+              "width": 1440,
+              "height": 900
+            },
+            {
+              "type": "frame",
+              "id": "CTMzR",
+              "x": 0,
+              "y": 0,
+              "name": "Hero Content",
+              "width": 1440,
+              "height": 900,
+              "layout": "vertical",
+              "gap": 24,
+              "padding": [
+                0,
+                0,
+                80,
+                0
+              ],
+              "justifyContent": "end",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "fqw9m",
+                  "name": "Tag Row",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "xZZWR",
+                      "name": "tagLine",
+                      "fill": "#C4A882",
+                      "width": 32,
+                      "height": 1
+                    },
+                    {
+                      "type": "text",
+                      "id": "Ps0X5",
+                      "name": "tagText",
+                      "fill": "#C4A882",
+                      "content": "MOKU APP 全新上线",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "letterSpacing": 4
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "wqstx",
+                  "name": "heroTitle",
+                  "fill": "#2C2825",
+                  "textGrowth": "fixed-width",
+                  "width": 600,
+                  "content": "将美好设计\n收入掌心",
+                  "lineHeight": 1.05,
+                  "textAlign": "center",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 72,
+                  "fontWeight": "300",
+                  "letterSpacing": -2
+                },
+                {
+                  "type": "text",
+                  "id": "cDxHY",
+                  "name": "heroSub",
+                  "fill": "#8C8278",
+                  "textGrowth": "fixed-width",
+                  "width": 400,
+                  "content": "浏览系列 · 预约体验 · 专属优惠\n尽在 MOKU App",
+                  "lineHeight": 1.6,
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "frame",
+                  "id": "1hrYF",
+                  "name": "CTA Buttons",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "OE5TB",
+                      "name": "App Store Btn",
+                      "fill": "#2C2825",
+                      "cornerRadius": 999,
+                      "gap": 10,
+                      "padding": [
+                        14,
+                        32
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "rOThn",
+                          "name": "appleIcon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "apple",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FAF8F5"
+                        },
+                        {
+                          "type": "text",
+                          "id": "fthM8",
+                          "name": "appStoreText",
+                          "fill": "#FAF8F5",
+                          "content": "App Store 下载",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "500",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jbr6V",
+                      "name": "Google Play Btn",
+                      "cornerRadius": 999,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#2C2825"
+                      },
+                      "gap": 10,
+                      "padding": [
+                        14,
+                        32
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "iO2XS",
+                          "name": "gPlayIcon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "play",
+                          "iconFontFamily": "lucide",
+                          "fill": "#2C2825"
+                        },
+                        {
+                          "type": "text",
+                          "id": "r9b0y",
+                          "name": "gPlayText",
+                          "fill": "#2C2825",
+                          "content": "Google Play",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "500",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "saAWh",
+                  "name": "heroTip",
+                  "fill": "#8C827899",
+                  "content": "支持 iOS 16+ / Android 12+",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "300"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "29H9Q",
+          "name": "Bento Section",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            120,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "TfXNy",
+              "name": "bentoTag",
+              "fill": "#C4A882",
+              "content": "功能一览",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "letterSpacing": 6
+            },
+            {
+              "type": "text",
+              "id": "S6aKy",
+              "name": "bentoTitle",
+              "fill": "#2C2825",
+              "textGrowth": "fixed-width",
+              "width": 500,
+              "content": "为你精心设计的\n每一处细节",
+              "lineHeight": 1.1,
+              "textAlign": "center",
+              "fontFamily": "Cormorant Garamond",
+              "fontSize": 48,
+              "fontWeight": "300"
+            },
+            {
+              "type": "frame",
+              "id": "n6lET",
+              "name": "Bento Grid",
+              "width": 1280,
+              "height": 940,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "jqXxY",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Card A - AR Preview",
+                  "clip": true,
+                  "width": 630,
+                  "height": 620,
+                  "cornerRadius": 24,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "ahGyJ",
+                      "x": 0,
+                      "y": 0,
+                      "name": "Card A BG",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "jakubzerdzicki",
+                        "link": "https://unsplash.com/@jakubzerdzicki",
+                        "author": "Jakub Żerdzicki"
+                      },
+                      "width": 630,
+                      "height": 620,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1730094485174-e543677a2a24?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5NDEwODd8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "f2x8A",
+                      "x": 0,
+                      "y": 0,
+                      "name": "Card A Overlay",
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 0,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#2C282500",
+                            "position": 0
+                          },
+                          {
+                            "color": "#2C282500",
+                            "position": 0.4
+                          },
+                          {
+                            "color": "#2C2825CC",
+                            "position": 0.8
+                          },
+                          {
+                            "color": "#2C2825EE",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "width": 630,
+                      "height": 620
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ok2xk",
+                      "x": 530,
+                      "y": 20,
+                      "name": "Badge",
+                      "fill": "#C4A88233",
+                      "cornerRadius": 999,
+                      "padding": [
+                        6,
+                        14
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "k07nd",
+                          "name": "cardABadgeText",
+                          "fill": "#C4A882",
+                          "content": "核心功能",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "500",
+                          "letterSpacing": 1
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "JhwPc",
+                      "x": 32,
+                      "y": 520,
+                      "name": "Card A Text",
+                      "width": 400,
+                      "layout": "vertical",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "05zvO",
+                          "name": "cardATitle",
+                          "fill": "#FAF8F5",
+                          "content": "AR 实景预览",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 28,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "qw6hg",
+                          "name": "cardADesc",
+                          "fill": "#FAF8F5AA",
+                          "content": "将家具放入你的空间，所见即所得",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "300"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "FMIKl",
+                  "x": 650,
+                  "y": 0,
+                  "name": "Card B - Smart Recommend",
+                  "width": 305,
+                  "height": 300,
+                  "fill": "#F0EBE3",
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "jR6g8",
+                      "name": "cardBIcon",
+                      "width": 40,
+                      "height": 40,
+                      "iconFontName": "sparkles",
+                      "iconFontFamily": "lucide",
+                      "fill": "#C4A882"
+                    },
+                    {
+                      "type": "text",
+                      "id": "tC2zq",
+                      "name": "cardBTitle",
+                      "fill": "#2C2825",
+                      "content": "智能推荐",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 22,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "5qwH0",
+                      "name": "cardBDesc",
+                      "fill": "#8C8278",
+                      "textGrowth": "fixed-width",
+                      "width": 200,
+                      "content": "根据你的偏好\n精准推荐",
+                      "lineHeight": 1.5,
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "300"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CraBs",
+                  "x": 975,
+                  "y": 0,
+                  "name": "Card C - Book Store",
+                  "width": 305,
+                  "height": 300,
+                  "fill": "#2C2825",
+                  "cornerRadius": 24,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "zeroz",
+                      "name": "cardCIcon",
+                      "width": 40,
+                      "height": 40,
+                      "iconFontName": "calendar",
+                      "iconFontFamily": "lucide",
+                      "fill": "#C4A882"
+                    },
+                    {
+                      "type": "text",
+                      "id": "LcpTR",
+                      "name": "cardCTitle",
+                      "fill": "#FAF8F5",
+                      "content": "预约到店",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 22,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Q6vCw",
+                      "name": "cardCDesc",
+                      "fill": "#FAF8F599",
+                      "textGrowth": "fixed-width",
+                      "width": 200,
+                      "content": "随时预约\n亲临体验",
+                      "lineHeight": 1.5,
+                      "textAlign": "center",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "300"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CoyUL",
+                  "x": 650,
+                  "y": 320,
+                  "name": "Card D - VIP Benefits",
+                  "width": 630,
+                  "height": 300,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 90,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#C4A88219",
+                        "position": 0
+                      },
+                      {
+                        "color": "#F0EBE3",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": 24,
+                  "gap": 24,
+                  "padding": [
+                    0,
+                    40
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "Gwgfp",
+                      "name": "cardDIcon",
+                      "width": 48,
+                      "height": 48,
+                      "iconFontName": "crown",
+                      "iconFontFamily": "lucide",
+                      "fill": "#C4A882"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "5LFnk",
+                      "name": "Card D Text",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "6pUPe",
+                          "name": "cardDTitle",
+                          "fill": "#2C2825",
+                          "content": "专属会员权益",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 24,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "text",
+                          "id": "r6rpY",
+                          "name": "cardDDesc",
+                          "fill": "#8C8278",
+                          "textGrowth": "fixed-width",
+                          "width": 360,
+                          "content": "新人注册享 9 折 · 生日专属礼遇 · 优先预览新品",
+                          "lineHeight": 1.6,
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "300"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "XuTG6",
+                  "x": 0,
+                  "y": 640,
+                  "name": "Card E - Inspiration",
+                  "clip": true,
+                  "width": 305,
+                  "height": 300,
+                  "fill": "#F0EBE3",
+                  "cornerRadius": 24,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "T7XrJ",
+                      "x": 30,
+                      "y": 50,
+                      "name": "Img Stack 1",
+                      "rotation": -6.000000000000001,
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "mrkheu",
+                        "link": "https://unsplash.com/@mrkheu",
+                        "author": "Le Quan"
+                      },
+                      "width": 180,
+                      "height": 220,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1706523051723-d01f22e0ee79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5NDExMzF8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "id": "o5TXR",
+                      "x": 80,
+                      "y": 40,
+                      "name": "Img Stack 2",
+                      "rotation": 3.0000000000000004,
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "auroom",
+                        "link": "https://unsplash.com/@auroom",
+                        "author": "Auroom Wellness"
+                      },
+                      "width": 180,
+                      "height": 220,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1759300208443-e2450c3cac36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5NDExMzJ8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      },
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "8ylyY",
+                      "x": 24,
+                      "y": 260,
+                      "name": "cardELabel",
+                      "fill": "#2C2825",
+                      "content": "灵感图集",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "lhoNl",
+          "name": "App Preview Section",
+          "width": "fill_container",
+          "fill": "#F0EBE3",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            120,
+            0
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "UPZag",
+              "name": "previewTag",
+              "fill": "#C4A882",
+              "content": "界面预览",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "letterSpacing": 6
+            },
+            {
+              "type": "text",
+              "id": "aMUWW",
+              "name": "previewTitle",
+              "fill": "#2C2825",
+              "content": "优雅，从每一次触碰开始",
+              "fontFamily": "Cormorant Garamond",
+              "fontSize": 48,
+              "fontWeight": "300",
+              "letterSpacing": -1
+            },
+            {
+              "type": "frame",
+              "id": "kVoA0",
+              "name": "Phone Mockups",
+              "gap": 32,
+              "padding": [
+                20,
+                80
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "ff87s",
+                  "name": "Phone 1 - Home",
+                  "clip": true,
+                  "width": 240,
+                  "height": 500,
+                  "fill": "#FAF8F5",
+                  "cornerRadius": 40,
+                  "stroke": {
+                    "thickness": 8,
+                    "fill": "#2C2825"
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "gLqTG",
+                      "x": 0,
+                      "y": 0,
+                      "name": "Screen 1",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "gouuwi",
+                        "link": "https://unsplash.com/@gouuwi",
+                        "author": "Jules Gouwy"
+                      },
+                      "width": 224,
+                      "height": 484,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1699268066886-f121a2148610?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5NDExNzV8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "DoWBu",
+                      "x": 60,
+                      "y": 440,
+                      "name": "ph1Label",
+                      "fill": "#2C2825CC",
+                      "cornerRadius": 12,
+                      "padding": [
+                        6,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "q4IlS",
+                          "name": "ph1LabelText",
+                          "fill": "#FAF8F5",
+                          "content": "首页",
+                          "fontFamily": "Inter",
+                          "fontSize": 11
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "V8zlW",
+                  "name": "Phone 2 - Product",
+                  "clip": true,
+                  "width": 240,
+                  "height": 500,
+                  "fill": "#FAF8F5",
+                  "cornerRadius": 40,
+                  "stroke": {
+                    "thickness": 8,
+                    "fill": "#2C2825"
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "96svi",
+                      "x": 0,
+                      "y": 0,
+                      "name": "Screen 2",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "forlll",
+                        "link": "https://unsplash.com/@forlll",
+                        "author": "Forlll De Rad"
+                      },
+                      "width": 224,
+                      "height": 484,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1750306956241-521124641c73?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5NDExNzZ8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "90URN",
+                      "x": 50,
+                      "y": 440,
+                      "name": "ph2Label",
+                      "fill": "#2C2825CC",
+                      "cornerRadius": 12,
+                      "padding": [
+                        6,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "c7ps8",
+                          "name": "ph2LabelText",
+                          "fill": "#FAF8F5",
+                          "content": "商品详情",
+                          "fontFamily": "Inter",
+                          "fontSize": 11
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GkrK9",
+                  "name": "Phone 3 - AR",
+                  "clip": true,
+                  "width": 240,
+                  "height": 500,
+                  "fill": "#FAF8F5",
+                  "cornerRadius": 40,
+                  "stroke": {
+                    "thickness": 8,
+                    "fill": "#2C2825"
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "DNRTv",
+                      "x": 0,
+                      "y": 0,
+                      "name": "Screen 3",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "sumup",
+                        "link": "https://unsplash.com/@sumup",
+                        "author": "SumUp"
+                      },
+                      "width": 224,
+                      "height": 484,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1742240216264-f0aac25ef4ba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5NDEyMDB8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "7Uhxy",
+                      "x": 55,
+                      "y": 440,
+                      "name": "ph3Label",
+                      "fill": "#2C2825CC",
+                      "cornerRadius": 12,
+                      "padding": [
+                        6,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "pSPX0",
+                          "name": "ph3LabelText",
+                          "fill": "#FAF8F5",
+                          "content": "AR 预览",
+                          "fontFamily": "Inter",
+                          "fontSize": 11
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "v01vg",
+                  "name": "Phone 4 - Cart",
+                  "clip": true,
+                  "width": 240,
+                  "height": 500,
+                  "fill": "#FAF8F5",
+                  "cornerRadius": 40,
+                  "stroke": {
+                    "thickness": 8,
+                    "fill": "#2C2825"
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "G8iEi",
+                      "x": 0,
+                      "y": 0,
+                      "name": "Screen 4",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "masutamat",
+                        "link": "https://unsplash.com/@masutamat",
+                        "author": "Matthew Job Estacio"
+                      },
+                      "width": 224,
+                      "height": 484,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1705910066948-a8f8f47d24f9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5NDEyMDF8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mGzeq",
+                      "x": 55,
+                      "y": 440,
+                      "name": "ph4Label",
+                      "fill": "#2C2825CC",
+                      "cornerRadius": 12,
+                      "padding": [
+                        6,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Phv3z",
+                          "name": "ph4LabelText",
+                          "fill": "#FAF8F5",
+                          "content": "购物车",
+                          "fontFamily": "Inter",
+                          "fontSize": 11
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "khETR",
+                  "name": "Phone 5 - Profile",
+                  "clip": true,
+                  "width": 240,
+                  "height": 500,
+                  "fill": "#FAF8F5",
+                  "cornerRadius": 40,
+                  "stroke": {
+                    "thickness": 8,
+                    "fill": "#2C2825"
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "rdKBi",
+                      "x": 0,
+                      "y": 0,
+                      "name": "Screen 5",
+                      "metadata": {
+                        "type": "unsplash",
+                        "username": "buffulutu",
+                        "link": "https://unsplash.com/@buffulutu",
+                        "author": "Vince Picipo"
+                      },
+                      "width": 224,
+                      "height": 484,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "https://images.unsplash.com/photo-1651466122871-de0527f8b9a1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5NDEyMDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+                        "mode": "fill"
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "tGiN3",
+                      "x": 45,
+                      "y": 440,
+                      "name": "ph5Label",
+                      "fill": "#2C2825CC",
+                      "cornerRadius": 12,
+                      "padding": [
+                        6,
+                        12
+                      ],
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "jLb1k",
+                          "name": "ph5LabelText",
+                          "fill": "#FAF8F5",
+                          "content": "个人中心",
+                          "fontFamily": "Inter",
+                          "fontSize": 11
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "wZ8v2",
+          "name": "Brand Story Section",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 100,
+          "padding": [
+            120,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "qxICX",
+              "name": "Story Row 1",
+              "width": "fill_container",
+              "gap": 60,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "KjSnT",
+                  "name": "Story 1 Image",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "bobvanaubel",
+                    "link": "https://unsplash.com/@bobvanaubel",
+                    "author": "Bob van Aubel"
+                  },
+                  "clip": true,
+                  "width": 740,
+                  "height": 520,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1728379891769-5429538b17fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5NDEyMzJ8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 24
+                },
+                {
+                  "type": "frame",
+                  "id": "svMOm",
+                  "name": "Story 1 Text",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "hJ2Qf",
+                      "name": "story1Tag",
+                      "fill": "#C4A882",
+                      "content": "我们的故事",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "letterSpacing": 6
+                    },
+                    {
+                      "type": "text",
+                      "id": "4muXy",
+                      "name": "story1Title",
+                      "fill": "#2C2825",
+                      "textGrowth": "fixed-width",
+                      "width": 400,
+                      "content": "源于自然\n忠于手作",
+                      "lineHeight": 1.15,
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 44,
+                      "fontWeight": "300"
+                    },
+                    {
+                      "type": "text",
+                      "id": "5FwKp",
+                      "name": "story1Body",
+                      "fill": "#8C8278",
+                      "textGrowth": "fixed-width",
+                      "width": 400,
+                      "content": "MOKU 诞生于对自然材质的敬畏与对手工工艺的执着。每一件作品都经过匠人双手的反复打磨，将北欧的克制美学与东方的自然哲学融为一体。",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "300"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "fgJ8Z",
+              "name": "Story Row 2",
+              "width": "fill_container",
+              "gap": 60,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "eZ4vV",
+                  "name": "Story 2 Text",
+                  "width": 480,
+                  "layout": "vertical",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ljCGh",
+                      "name": "story2Tag",
+                      "fill": "#7B8E72",
+                      "content": "可持续承诺",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "letterSpacing": 6
+                    },
+                    {
+                      "type": "text",
+                      "id": "mpwRL",
+                      "name": "story2Title",
+                      "fill": "#2C2825",
+                      "textGrowth": "fixed-width",
+                      "width": 420,
+                      "content": "每一件家具\n都是对地球的温柔",
+                      "lineHeight": 1.15,
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 44,
+                      "fontWeight": "300"
+                    },
+                    {
+                      "type": "text",
+                      "id": "30LMR",
+                      "name": "story2Body",
+                      "fill": "#8C8278",
+                      "textGrowth": "fixed-width",
+                      "width": 400,
+                      "content": "我们只使用可持续采伐的木材，每一步工序都遵循环保标准。从原材料到包装，我们在每个细节中践行对自然的承诺。",
+                      "lineHeight": 1.7,
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "300"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "mKkh1",
+                      "name": "Learn More Link",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "gfNI4",
+                          "name": "story2LinkText",
+                          "fill": "#2C2825",
+                          "content": "了解更多",
+                          "fontFamily": "Inter",
+                          "fontSize": 14
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "64wl4",
+                          "name": "story2LinkArrow",
+                          "width": 16,
+                          "height": 16,
+                          "iconFontName": "arrow-right",
+                          "iconFontFamily": "lucide",
+                          "fill": "#2C2825"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LMx6K",
+                  "name": "Story 2 Image",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "hieptltb97",
+                    "link": "https://unsplash.com/@hieptltb97",
+                    "author": "Nguyễn Hiệp"
+                  },
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 520,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1743385200721-ba418b82a1f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5NDEyNTN8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "cornerRadius": 24
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "VPaOS",
+          "name": "Reviews Section",
+          "width": "fill_container",
+          "fill": "#2C2825",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            120,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "rMfUA",
+              "name": "reviewTag",
+              "fill": "#C4A882",
+              "content": "用户心声",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "letterSpacing": 8
+            },
+            {
+              "type": "frame",
+              "id": "z8tcm",
+              "name": "Review Card",
+              "width": 800,
+              "height": "fit_content(320)",
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "JS0WH",
+                  "x": -16,
+                  "y": -40,
+                  "name": "quoteMark",
+                  "fill": "#C4A88233",
+                  "content": "“",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 160,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "frame",
+                  "id": "Mf4Xi",
+                  "x": 0,
+                  "y": 60,
+                  "name": "Review Inner",
+                  "width": 800,
+                  "layout": "vertical",
+                  "gap": 28,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "9uk2s",
+                      "name": "Stars",
+                      "gap": 6,
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "nwqm7",
+                          "name": "star1",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "#C4A882"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "csF1q",
+                          "name": "star2",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "#C4A882"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "Ls1A0",
+                          "name": "star3",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "#C4A882"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "QdjJF",
+                          "name": "star4",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "#C4A882"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "ovi56",
+                          "name": "star5",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "star",
+                          "iconFontFamily": "lucide",
+                          "fill": "#C4A882"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "lE9Oe",
+                      "name": "reviewText",
+                      "fill": "#FAF8F5E6",
+                      "textGrowth": "fixed-width",
+                      "width": 700,
+                      "content": "MOKU App 让我重新定义了“家”的含义。AR 预览功能太惊艳了，\n每一件家具都能在购买前精确地看到它在家中的样子。",
+                      "lineHeight": 1.6,
+                      "textAlign": "center",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 24,
+                      "fontWeight": "300",
+                      "fontStyle": "italic"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "a4upB",
+                      "name": "User Info",
+                      "gap": 16,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "xG1wG",
+                          "name": "avatar",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "hieuanhcauam",
+                            "link": "https://unsplash.com/@hieuanhcauam",
+                            "author": "Elist Nguyen"
+                          },
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1761635491338-f2767d72f997?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5NDEyOTh8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "width": 48,
+                          "height": 48
+                        },
+                        {
+                          "type": "frame",
+                          "id": "v1xQa",
+                          "name": "User Text",
+                          "layout": "vertical",
+                          "gap": 4,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "wEGq9",
+                              "name": "userName",
+                              "fill": "#FAF8F5",
+                              "content": "李雨晴",
+                              "fontFamily": "Inter",
+                              "fontSize": 15,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "text",
+                              "id": "asOtp",
+                              "name": "userTitle",
+                              "fill": "#8C8278",
+                              "content": "室内设计师 · 上海",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "300"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "200TQ",
+                      "name": "Carousel Dots",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "9bhr2",
+                          "name": "dot1",
+                          "fill": "#C4A882",
+                          "width": 32,
+                          "height": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "6DnUx",
+                          "name": "dot2",
+                          "fill": "#FAF8F54D",
+                          "width": 8,
+                          "height": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "yAoFT",
+                          "name": "dot3",
+                          "fill": "#FAF8F54D",
+                          "width": 8,
+                          "height": 4
+                        },
+                        {
+                          "type": "rectangle",
+                          "cornerRadius": 2,
+                          "id": "p5F4H",
+                          "name": "dot4",
+                          "fill": "#FAF8F54D",
+                          "width": 8,
+                          "height": 4
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ux4Mt",
+                  "x": 320,
+                  "y": 340,
+                  "name": "Nav Arrows",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Trpe1",
+                      "name": "leftArrow",
+                      "width": 48,
+                      "height": 48,
+                      "cornerRadius": 999,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#FAF8F533"
+                      },
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "AnRL4",
+                          "name": "leftArrowIcon",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "chevron-left",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FAF8F580"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "IHBAF",
+                      "name": "rightArrow",
+                      "width": 48,
+                      "height": 48,
+                      "cornerRadius": 999,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#FAF8F533"
+                      },
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "nntND",
+                          "name": "rightArrowIcon",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "chevron-right",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FAF8F580"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "cdHQ2",
+          "name": "CTA Section",
+          "clip": true,
+          "width": "fill_container",
+          "height": 700,
+          "layout": "none",
+          "children": [
+            {
+              "type": "frame",
+              "id": "LPq78",
+              "x": 0,
+              "y": 0,
+              "name": "CTA BG",
+              "metadata": {
+                "type": "unsplash",
+                "username": "baileyal3xander",
+                "link": "https://unsplash.com/@baileyal3xander",
+                "author": "Bailey Alexander"
+              },
+              "width": 1440,
+              "height": 700,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "https://images.unsplash.com/photo-1649083048269-8bfb755e7b87?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5NDEzMjV8&ixlib=rb-4.1.0&q=80&w=1080",
+                "mode": "fill"
+              }
+            },
+            {
+              "type": "rectangle",
+              "id": "I9o9r",
+              "x": 0,
+              "y": 0,
+              "name": "CTA Overlay",
+              "fill": "#2C2825CC",
+              "width": 1440,
+              "height": 700
+            },
+            {
+              "type": "frame",
+              "id": "NciGI",
+              "x": 0,
+              "y": 0,
+              "name": "CTA Content",
+              "width": 1440,
+              "height": 700,
+              "layout": "vertical",
+              "gap": 32,
+              "padding": [
+                80,
+                0
+              ],
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "uWqPt",
+                  "name": "ctaTag",
+                  "fill": "#C4A882",
+                  "content": "立即下载",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "letterSpacing": 6
+                },
+                {
+                  "type": "text",
+                  "id": "FRqT0",
+                  "name": "ctaTitle",
+                  "fill": "#FAF8F5",
+                  "textGrowth": "fixed-width",
+                  "width": 600,
+                  "content": "让 MOKU\n成为你的生活美学伙伴",
+                  "lineHeight": 1.1,
+                  "textAlign": "center",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 56,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "text",
+                  "id": "QFMD2",
+                  "name": "ctaSub",
+                  "fill": "#FAF8F5B3",
+                  "content": "超过 50,000 位用户已在 App 中找到灵感",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "frame",
+                  "id": "OBao8",
+                  "name": "Download Buttons",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Lojip",
+                      "name": "App Store DL",
+                      "fill": "#000000",
+                      "cornerRadius": 12,
+                      "gap": 12,
+                      "padding": [
+                        14,
+                        28
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "sawgO",
+                          "name": "dlAppleIcon",
+                          "width": 28,
+                          "height": 28,
+                          "iconFontName": "apple",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "F1O0m",
+                          "name": "dlAppleText",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "hnaSn",
+                              "name": "dlAppleSmall",
+                              "fill": "#FFFFFFAA",
+                              "content": "Download on the",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "300"
+                            },
+                            {
+                              "type": "text",
+                              "id": "XIOy1",
+                              "name": "dlAppleBig",
+                              "fill": "#FFFFFF",
+                              "content": "App Store",
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "qdnsK",
+                      "name": "Google Play DL",
+                      "fill": "#000000",
+                      "cornerRadius": 12,
+                      "gap": 12,
+                      "padding": [
+                        14,
+                        28
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "ktJ66",
+                          "name": "dlPlayIcon",
+                          "width": 28,
+                          "height": 28,
+                          "iconFontName": "play",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FFFFFF"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "TFCGJ",
+                          "name": "dlPlayText",
+                          "layout": "vertical",
+                          "gap": 2,
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "KEuSK",
+                              "name": "dlPlaySmall",
+                              "fill": "#FFFFFFAA",
+                              "content": "GET IT ON",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "fontWeight": "300",
+                              "letterSpacing": 1
+                            },
+                            {
+                              "type": "text",
+                              "id": "9qZjy",
+                              "name": "dlPlayBig",
+                              "fill": "#FFFFFF",
+                              "content": "Google Play",
+                              "fontFamily": "Inter",
+                              "fontSize": 18,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "f7vKu",
+                  "name": "QR Group",
+                  "layout": "vertical",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "n0U12",
+                      "name": "qrBox",
+                      "width": 112,
+                      "height": 112,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 16,
+                      "padding": 8,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "hY0gr",
+                          "name": "qrPlaceholder",
+                          "width": 64,
+                          "height": 64,
+                          "iconFontName": "qr-code",
+                          "iconFontFamily": "lucide",
+                          "fill": "#2C2825"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "DFStr",
+                      "name": "qrText",
+                      "fill": "#FAF8F580",
+                      "content": "扫码直接下载",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "300"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "TRbbz",
+          "name": "Subscribe Section",
+          "width": "fill_container",
+          "fill": "#F0EBE3",
+          "layout": "vertical",
+          "padding": [
+            100,
+            80
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "y0XlA",
+              "name": "Sub Inner",
+              "width": 560,
+              "layout": "vertical",
+              "gap": 24,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "YfHVs",
+                  "name": "subTitle",
+                  "fill": "#2C2825",
+                  "content": "抢先知道新品上线",
+                  "textAlign": "center",
+                  "fontFamily": "Cormorant Garamond",
+                  "fontSize": 36,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "text",
+                  "id": "fVfxp",
+                  "name": "subDesc",
+                  "fill": "#8C8278",
+                  "content": "订阅我们的通讯，获取独家优惠与设计灵感",
+                  "textAlign": "center",
+                  "fontFamily": "Inter",
+                  "fontSize": 15,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "frame",
+                  "id": "RcxmA",
+                  "name": "Sub Form",
+                  "width": "fill_container",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "wF9Nd",
+                      "name": "Input",
+                      "width": "fill_container",
+                      "height": 56,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": [
+                        999,
+                        0,
+                        0,
+                        999
+                      ],
+                      "padding": [
+                        0,
+                        24
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "GTcBw",
+                          "name": "subPlaceholder",
+                          "fill": "#8C827880",
+                          "content": "输入邮箱地址",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "300"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "gNdyt",
+                      "name": "Sub Button",
+                      "height": 56,
+                      "fill": "#2C2825",
+                      "cornerRadius": [
+                        0,
+                        999,
+                        999,
+                        0
+                      ],
+                      "padding": [
+                        0,
+                        32
+                      ],
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Ilbdi",
+                          "name": "subBtnText",
+                          "fill": "#FAF8F5",
+                          "content": "订阅",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "500",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "Bpzj7",
+                  "name": "subPrivacy",
+                  "fill": "#8C827899",
+                  "content": "我们尊重你的隐私，随时可以退订",
+                  "fontFamily": "Inter",
+                  "fontSize": 12,
+                  "fontWeight": "300"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "cQt6u",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#2C2825",
+          "layout": "vertical",
+          "gap": 60,
+          "padding": [
+            80,
+            80,
+            40,
+            80
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "9JVPE",
+              "name": "Footer Top",
+              "width": "fill_container",
+              "gap": 60,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "Ke9Le",
+                  "name": "Brand Col",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 20,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WqksK",
+                      "name": "footLogo",
+                      "fill": "#FAF8F5",
+                      "content": "MOKU",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 28,
+                      "fontWeight": "300",
+                      "letterSpacing": 6
+                    },
+                    {
+                      "type": "text",
+                      "id": "Nac1a",
+                      "name": "footTagline",
+                      "fill": "#FAF8F599",
+                      "content": "自然之美，日用之道",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "300"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ymjOG",
+                      "name": "Social Icons",
+                      "gap": 16,
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "hws0W",
+                          "name": "social1",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "instagram",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FAF8F599"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "86NuU",
+                          "name": "social2",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "twitter",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FAF8F599"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "TpYc4",
+                          "name": "social3",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "message-circle",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FAF8F599"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "dQfKc",
+                          "name": "social4",
+                          "width": 20,
+                          "height": 20,
+                          "iconFontName": "bookmark",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FAF8F599"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "CvIGV",
+                  "name": "Explore Col",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "PsuhG",
+                      "name": "footCol2Title",
+                      "fill": "#FAF8F5",
+                      "content": "探索",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "ho4LK",
+                      "name": "footCol2L1",
+                      "fill": "#FAF8F599",
+                      "content": "全部系列",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "300"
+                    },
+                    {
+                      "type": "text",
+                      "id": "0KNen",
+                      "name": "footCol2L2",
+                      "fill": "#FAF8F599",
+                      "content": "新品上架",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "300"
+                    },
+                    {
+                      "type": "text",
+                      "id": "sVJ6I",
+                      "name": "footCol2L3",
+                      "fill": "#FAF8F599",
+                      "content": "畅销产品",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "300"
+                    },
+                    {
+                      "type": "text",
+                      "id": "pgDcr",
+                      "name": "footCol2L4",
+                      "fill": "#FAF8F599",
+                      "content": "限量合作",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "300"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "jkeYk",
+                  "name": "Service Col",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "2wAtK",
+                      "name": "footCol3Title",
+                      "fill": "#FAF8F5",
+                      "content": "服务",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "bFv2o",
+                      "name": "footCol3L1",
+                      "fill": "#FAF8F599",
+                      "content": "配送说明",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "300"
+                    },
+                    {
+                      "type": "text",
+                      "id": "CbkRI",
+                      "name": "footCol3L2",
+                      "fill": "#FAF8F599",
+                      "content": "退换政策",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "300"
+                    },
+                    {
+                      "type": "text",
+                      "id": "EgTts",
+                      "name": "footCol3L3",
+                      "fill": "#FAF8F599",
+                      "content": "保养指南",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "300"
+                    },
+                    {
+                      "type": "text",
+                      "id": "0ik3g",
+                      "name": "footCol3L4",
+                      "fill": "#FAF8F599",
+                      "content": "联系我们",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "300"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "i2GjE",
+                  "name": "Download Col",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "aOnHl",
+                      "name": "footCol4Title",
+                      "fill": "#FAF8F5",
+                      "content": "下载 App",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "frame",
+                      "id": "5XsY5",
+                      "name": "footAppStore",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#FAF8F533"
+                      },
+                      "gap": 8,
+                      "padding": [
+                        10,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "fzM5r",
+                          "name": "footAppleIcon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "apple",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FAF8F5"
+                        },
+                        {
+                          "type": "text",
+                          "id": "g1kOo",
+                          "name": "footAppleText",
+                          "fill": "#FAF8F5",
+                          "content": "App Store",
+                          "fontFamily": "Inter",
+                          "fontSize": 13
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "crk5c",
+                      "name": "footGPlay",
+                      "cornerRadius": 8,
+                      "stroke": {
+                        "thickness": 1,
+                        "fill": "#FAF8F533"
+                      },
+                      "gap": 8,
+                      "padding": [
+                        10,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "8GC6q",
+                          "name": "footPlayIcon",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "play",
+                          "iconFontFamily": "lucide",
+                          "fill": "#FAF8F5"
+                        },
+                        {
+                          "type": "text",
+                          "id": "WbiRv",
+                          "name": "footPlayText",
+                          "fill": "#FAF8F5",
+                          "content": "Google Play",
+                          "fontFamily": "Inter",
+                          "fontSize": 13
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "VTG40",
+              "name": "Footer Divider",
+              "fill": "#FAF8F51A",
+              "width": "fill_container",
+              "height": 1
+            },
+            {
+              "type": "frame",
+              "id": "KlecH",
+              "name": "Footer Bottom",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "10Aeg",
+                  "name": "footCopy",
+                  "fill": "#FAF8F566",
+                  "content": "© 2026 MOKU. All rights reserved.",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "frame",
+                  "id": "osjWU",
+                  "name": "Footer Links",
+                  "gap": 24,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "RdpLx",
+                      "name": "footLink1",
+                      "fill": "#FAF8F566",
+                      "content": "隐私政策",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "300"
+                    },
+                    {
+                      "type": "text",
+                      "id": "aHc1g",
+                      "name": "footLink2",
+                      "fill": "#FAF8F566",
+                      "content": "使用条款",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "300"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Mq9QS",
+                      "name": "footLink3",
+                      "fill": "#FAF8F566",
+                      "content": "Cookie 设置",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "300"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
